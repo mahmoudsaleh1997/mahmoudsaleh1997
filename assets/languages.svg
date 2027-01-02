@@ -13,9 +13,9 @@
 <clipPath id="r"><rect x="25" y="58" width="405" height="10" rx="5"/></clipPath><g clip-path="url(#r)">
 <rect x="25.0" y="58" width="262.8" height="10" fill="#00B4AB" style="animation:grow .8s ease-out"/>
 <rect x="287.3" y="58" width="59.0" height="10" fill="#3178c6" style="animation:grow .8s ease-out"/>
-<rect x="345.8" y="58" width="31.5" height="10" fill="#4F5D95" style="animation:grow .8s ease-out"/>
-<rect x="376.8" y="58" width="26.3" height="10" fill="#fcb32c" style="animation:grow .8s ease-out"/>
-<rect x="402.6" y="58" width="24.5" height="10" fill="#3572A5" style="animation:grow .8s ease-out"/>
+<rect x="345.7" y="58" width="31.5" height="10" fill="#4F5D95" style="animation:grow .8s ease-out"/>
+<rect x="376.7" y="58" width="26.3" height="10" fill="#fcb32c" style="animation:grow .8s ease-out"/>
+<rect x="402.5" y="58" width="24.5" height="10" fill="#3572A5" style="animation:grow .8s ease-out"/>
 <rect x="426.6" y="58" width="3.9" height="10" fill="#f1e05a" style="animation:grow .8s ease-out"/>
 </g>
 <g class="fade" style="animation-delay:0ms"><circle cx="31" cy="95" r="6" fill="#00B4AB"/><text x="45" y="100" class="v">Dart</text><text x="215" y="100" class="l" text-anchor="end">64.8%</text></g>
